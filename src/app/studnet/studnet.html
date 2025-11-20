@@ -1,0 +1,12 @@
+<p>studnet works!</p>
+<div>
+    <input type="text" [(ngModel)]="name" placeholder="Name" value="Kumar" /> <br/>
+    <input type="text" [(ngModel)]="age" placeholder="Age" /> <br/>
+    <input type="text" [(ngModel)]="city" placeholder="City" /> <br/>
+    <button (click)="saveStudent()">Save</button>
+    <button (click)="showStudents()">Display</button>
+    <div>{{msg}}</div>
+
+    <!-- <div>{{outStr}}</div> -->
+    <div [innerHTML]="outStr"></div>
+</div>
