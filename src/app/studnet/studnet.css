@@ -1,0 +1,11 @@
+body {
+    background-color: aquamarine;
+}
+
+.student-box{
+    margin: 0 auto;
+    width: 25%;
+    background-color: brown;
+    padding: 10px;
+    border: solid 2px blue;
+}
